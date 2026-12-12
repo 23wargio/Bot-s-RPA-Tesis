@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SEE - SOL",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "7og9fX0MZkO7_lprYhISHQ",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/7og9fX0MZkO7_lprYhISHQ",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:10:39.1074301Z",
+  "Updated": "2026-12-12T07:10:39.1074301Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

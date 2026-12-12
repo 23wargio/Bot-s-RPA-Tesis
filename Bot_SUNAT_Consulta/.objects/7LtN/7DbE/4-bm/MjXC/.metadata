@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Comprobantes de pago",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "MjXCMzC-zEOqvQfPycnQuA",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/MjXCMzC-zEOqvQfPycnQuA",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:10:12.4209732Z",
+  "Updated": "2026-12-12T07:10:12.4209732Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

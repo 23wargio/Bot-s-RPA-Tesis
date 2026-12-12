@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Consultar Factura y Nota",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "Iay1hxZSRUCVAbnTkJd21Q",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/Iay1hxZSRUCVAbnTkJd21Q",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:11:15.5924193Z",
+  "Updated": "2026-12-12T07:11:15.5924193Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

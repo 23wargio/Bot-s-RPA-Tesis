@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT criterio.fec_hasta",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "59tyw454I0ibLEoebZi15g",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/59tyw454I0ibLEoebZi15g",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:41:49.7832857Z",
+  "Updated": "2026-12-12T07:41:49.7832857Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="N-YtxChOQka_vdTswiiCcw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" DesignTimeRectangle="623, 279, 135, 11" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='iframeApplication' tag='IFRAME' /&gt;&lt;webctrl class='form-table-2' css-selector='body&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table' idx='2' tableRow='1' tag='TABLE' /&gt;&lt;webctrl id='criterio.fec_desde' tableRow='1' tag='INPUT' /&gt;" Guid="ba8a1ea1-9507-4bea-8c00-58d68d3ee3c1" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3aac45c3858ebbd02a9522bc349aa5df.jpg" xmlns="">0OyLDrl8Nq0ug7-5sSzwoAw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

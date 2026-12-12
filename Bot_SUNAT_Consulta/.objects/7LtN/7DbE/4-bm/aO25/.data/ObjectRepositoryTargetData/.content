@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="cjh6FZcavkOH1jMLAJyafw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" DesignTimeRectangle="493, 419, 116, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='spanNivelDescripcion' parentid='nivel3_11_5_3' tag='SPAN' /&gt;" Guid="f9f31dea-a03f-4d29-8719-d163267646f9" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="a26e87a3d5186df4290d43fb12391a55.jpg" xmlns="">0ei-cngfy0E6BBdt8UEx6iQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

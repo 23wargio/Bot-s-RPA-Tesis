@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome SUNAT - Menú SOL",
+  "Type": "Screen",
+  "Id": "-WYbrUO7l0CUItNBEHbtIA",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/-WYbrUO7l0CUItNBEHbtIA",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/7DbEOA09jU2af90SFaczoA",
+  "Created": "2026-11-26T16:32:04.911522Z",
+  "Updated": "2026-11-26T16:32:04.911522Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

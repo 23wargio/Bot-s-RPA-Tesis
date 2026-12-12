@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Aceptar(2)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Xz8VOqW3k06ixoJzRfOv5w",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/Xz8VOqW3k06ixoJzRfOv5w",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:59:09.2159641Z",
+  "Updated": "2026-12-12T07:59:09.2159641Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

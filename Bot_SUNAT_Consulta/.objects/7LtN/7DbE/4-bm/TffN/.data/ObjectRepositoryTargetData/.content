@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="EwMWR9Yh7kaMIY4evvRvdw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" DesignTimeRectangle="635, 342, 40, 11" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='iframeApplication' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='form-table-2' tag='TABLE' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;&lt;webctrl id='criterio.btnContinuar_label' type='' tag='SPAN' class='dijitReset dijitInline dijitButtonText' aaname='Aceptar' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Aceptar' /&gt;" Guid="2a4ea81f-b960-4a33-aa92-4bd934d04880" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="618, 339, 60, 19" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='iframeApplication' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='form-table-2' tag='TABLE' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;&lt;webctrl id='criterio.btnContinuar' type='' tag='SPAN' class='dijitReset dijitStretch dijitButtonContents' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Aceptar' /&gt;" Guid="f623d7d6-3b08-4246-be12-1d517b480842" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8185a6fb5ad6167dae3284f73b1ec7b0.jpg" xmlns="">0A-Sro38RhkShk6roqsyXXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

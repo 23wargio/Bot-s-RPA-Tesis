@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT txtRuc",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "dIGb51pqoUCN57n5nwIysw",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/dIGb51pqoUCN57n5nwIysw",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T06:56:13.4078474Z",
+  "Updated": "2026-12-12T06:56:13.4078474Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

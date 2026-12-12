@@ -1,0 +1,361 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/credentials" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>Windows.Win32.Foundation</x:String>
+      <x:String>Windows.Win32.Graphics.GdiPlus</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>CredentialManagement</x:String>
+      <x:String>UiPath.Credentials.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Globalization</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>netstandard</AssemblyReference>
+      <AssemblyReference>CredentialManagement</AssemblyReference>
+      <AssemblyReference>UiPath.Credentials.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">True</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <Sequence DisplayName="Bot 1 - Descarga de facturas" sap:VirtualizedContainerService.HintSize="724,5188" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="s:DateTime" Name="dtInicio" />
+      <Variable x:TypeArguments="x:String" Name="strRUC" />
+      <Variable x:TypeArguments="x:String" Name="strUsuarioSOL" />
+      <Variable x:TypeArguments="ss:SecureString" Name="secClaveSOL" />
+      <Variable x:TypeArguments="x:String" Name="strFechaInicio" />
+      <Variable x:TypeArguments="x:String" Name="strFechaFin" />
+      <Variable x:TypeArguments="s:DateTime" Name="dtFin" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Cuadro de diálogo de entrada" sap:VirtualizedContainerService.HintSize="452,275" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Fecha de inicio (dd/MM/yyyy)" Title="Consulta SUNAT" TopMost="False">
+      <ui:InputDialog.Result>
+        <OutArgument x:TypeArguments="x:String">[strFechaInicio]</OutArgument>
+      </ui:InputDialog.Result>
+    </ui:InputDialog>
+    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Cuadro de diálogo de entrada" sap:VirtualizedContainerService.HintSize="452,275" sap2010:WorkflowViewState.IdRef="InputDialog_2" IsPassword="False" Label="Fecha de fin (dd/MM/yyyy)" Title="Consulta SUNAT" TopMost="False">
+      <ui:InputDialog.Result>
+        <OutArgument x:TypeArguments="x:String">[strFechaFin]</OutArgument>
+      </ui:InputDialog.Result>
+    </ui:InputDialog>
+    <If Condition="[Not (DateTime.TryParseExact(strFechaInicio, &quot;dd/MM/yyyy&quot;, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, dtInicio) AndAlso DateTime.TryParseExact(strFechaFin, &quot;dd/MM/yyyy&quot;, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, dtFin)) OrElse dtFin &lt; dtInicio OrElse (dtFin - dtInicio).TotalDays &gt; 31]" sap:VirtualizedContainerService.HintSize="452,558" sap2010:WorkflowViewState.IdRef="If_1">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,297" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Bandeja de mensajes" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Fechas inválidas: usa dd/MM/yyyy, fin posterior a inicio y máximo 31 días.&quot;]" />
+          <TerminateWorkflow DisplayName="Finalizar flujo de trabajo" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_1" Reason="Rango de fechas inválido" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Secuencia" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_6">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+    <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+      <Assign.To>
+        <OutArgument x:TypeArguments="s:DateTime">[dtInicio]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="s:DateTime">[DateTime.ParseExact(strFechaInicio, "dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture)]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_4">
+      <Assign.To>
+        <OutArgument x:TypeArguments="s:DateTime">[dtFin]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="s:DateTime">[DateTime.ParseExact(strFechaFin, "dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture)]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <p:GetSecureCredential CredentialType="Generic" DisplayName="Obtener credenciales seguras" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="GetSecureCredential_2" Password="[secClaveSOL]" PersistanceType="Enterprise" Target="SUNAT_SOL" Username="[strUsuarioSOL]" />
+    <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">[strRUC]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">["10720312561"]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <uix:NApplicationCard AttachMode="ByInstance" CloseMode="[UiPath.UIAutomationNext.Enums.NAppCloseMode.Never]" DisplayName="Chrome SUNAT - Menú SOL(1)" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,3409" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen]" ScopeGuid="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Hacer" sap:VirtualizedContainerService.HintSize="450,3214" sap2010:WorkflowViewState.IdRef="Sequence_3">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="variable2" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Escribir en 'INPUT txtRuc'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Text="[strRUC]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="api-seguridad.sunat.gob.pe/v1/clientessol/4f3b88b3-d9d6-402a-b85d-6a0bc857746a/oauth2/loginMenuSol" ContentHash="pZaScZ3YDESU9Ykwawo3Tg" DesignTimeRectangle="437, 393, 493, 34" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='txtRuc' tag='INPUT' /&gt;" Guid="80ada99f-f8e6-43b8-b19a-65bf279aed96" InformativeScreenshot="e3431ad22ecce9702317873781187a04.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/dIGb51pqoUCN57n5nwIysw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Escribir en 'INPUT txtUsuario'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Text="[strUsuarioSOL]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="api-seguridad.sunat.gob.pe/v1/clientessol/4f3b88b3-d9d6-402a-b85d-6a0bc857746a/oauth2/loginMenuSol" ContentHash="jfBF_he2-EqBG5vwkNrF7g" DesignTimeRectangle="437, 442, 493, 34" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='txtUsuario' tag='INPUT' /&gt;" Guid="62e25ab6-43a7-46bb-931c-ae1a20e1909e" InformativeScreenshot="cc8b8ecbfdcb637411308fa658b1c62d.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/G8HHbd3MV0Oqb7pJ5vWpqQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Escribir en 'INPUT txtContrasena'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" SecureText="[secClaveSOL]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="api-seguridad.sunat.gob.pe/v1/clientessol/4f3b88b3-d9d6-402a-b85d-6a0bc857746a/oauth2/loginMenuSol" ContentHash="PZljjhGgoU2dmYgnDRWjPA" DesignTimeRectangle="437, 491, 493, 34" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='txtContrasena' tag='INPUT' /&gt;" Guid="dc3095a3-6278-49bb-8d27-979560f257cc" InformativeScreenshot="ca23a91908c55c58190ffe6a5a671670.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/x6RmBkPOBEGfZXy6nQeRnw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clic 'Iniciar sesión'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="api-seguridad.sunat.gob.pe/v1/clientessol/4f3b88b3-d9d6-402a-b85d-6a0bc857746a/oauth2/loginMenuSol" ContentHash="3zGw-YG0Yk6askxkZ5ITTA" DesignTimeRectangle="637, 645, 93, 30" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='btnAceptar' tag='BUTTON' /&gt;" Guid="8ead2de9-4eea-43ce-b4de-34d3938d4988" InformativeScreenshot="e6baa0dad42c596f8fec5635bb0894f1.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/rfXQSNTzq0m_3wt6VuZLTw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clic 'Empresas'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="O_ccQ907bEaozVxSUnI9Og" DesignTimeRectangle="184, 376, 209, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='divOpcionServicio2' tag='H4' /&gt;" Guid="a1d4aa46-1b93-441a-8a5b-90ae262ebcc6" InformativeScreenshot="21068fad2e250ea0df3bf08a04d3119e.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/HTmrcVNpN0Sn9NVveR1now" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clic 'Comprobantes de pago'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="UpCk3fTB6kKXGJ8Vq9N5Sw" DesignTimeRectangle="463, 583, 171, 17" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='spanNivelDescripcion' parentid='nivel1_11' tag='SPAN' /&gt;" Guid="f7eb4b6d-479c-428f-9fcb-c6c323483766" InformativeScreenshot="5cffa7f6a1d14a5ebe5ff9f115406bbf.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/MjXCMzC-zEOqvQfPycnQuA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clic 'SEE - SOL'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="sum3pETFCUy7xvKnVJXEeg" DesignTimeRectangle="479, 652, 67, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='spanNivelDescripcion' parentid='nivel2_11_5' tag='SPAN' /&gt;" Guid="c16747f5-0dcc-480f-80f1-3d1bbd8dde53" InformativeScreenshot="2ef94fad0f0470688ba72a4d8a30c01c.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/7og9fX0MZkO7_lprYhISHQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clic 'Factura Electrónica'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="cjh6FZcavkOH1jMLAJyafw" DesignTimeRectangle="493, 419, 116, 15" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='spanNivelDescripcion' parentid='nivel3_11_5_3' tag='SPAN' /&gt;" Guid="f9f31dea-a03f-4d29-8719-d163267646f9" InformativeScreenshot="a26e87a3d5186df4290d43fb12391a55.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/aO2574W7EUaRzByZ69tPbg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clic 'Consultar Factura y Nota'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="SodUkOGZzkSShSryXBtLtQ" DesignTimeRectangle="502, 611, 233, 18" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='nivel4_11_5_3_1_2' tag='SPAN' /&gt;" Guid="1bbddbf4-6735-4967-8698-a58dc43f1be5" InformativeScreenshot="49d320c794dd884e9fe9760081c9ca68.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/Iay1hxZSRUCVAbnTkJd21Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Escribir en 'INPUT criterio.fec_desde'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="SameAsCard" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Text="[dtInicio.ToString(&quot;dd/MM/yyyy&quot;)]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="N-YtxChOQka_vdTswiiCcw" DesignTimeRectangle="623, 279, 135, 11" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='iframeApplication' tag='IFRAME' /&gt;&lt;webctrl class='form-table-2' css-selector='body&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table' idx='2' tableRow='1' tag='TABLE' /&gt;&lt;webctrl id='criterio.fec_desde' tableRow='1' tag='INPUT' /&gt;" Guid="ba8a1ea1-9507-4bea-8c00-58d68d3ee3c1" InformativeScreenshot="3aac45c3858ebbd02a9522bc349aa5df.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/p-XeqbOWxECxN4ykgbRjPA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Escribir en 'INPUT criterio.fec_hasta'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Text="[dtFin.ToString(&quot;dd/MM/yyyy&quot;)]" Version="V5">
+              <uix:NTypeInto.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="_tBR_gfilkK8y-DQJYVMGQ" DesignTimeRectangle="623, 301, 135, 11" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='iframeApplication' tag='IFRAME' /&gt;&lt;webctrl class='form-table-2' css-selector='body&amp;gt;div&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table&amp;gt;tbody&amp;gt;tr&amp;gt;td&amp;gt;table' idx='2' tableRow='1' tag='TABLE' /&gt;&lt;webctrl id='criterio.fec_hasta' tableRow='2' tag='INPUT' /&gt;" Guid="0d75183f-9b5f-456c-a84d-068b673f336f" InformativeScreenshot="8a93d1ba79fbb1734c72e9884777308a.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/59tyw454I0ibLEoebZi15g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NTypeInto.Target>
+              <uix:NTypeInto.VerifyOptions>
+                <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                  <uix:VerifyExecutionTypeIntoOptions.Retry>
+                    <InArgument x:TypeArguments="x:Boolean" />
+                  </uix:VerifyExecutionTypeIntoOptions.Retry>
+                  <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                    <InArgument x:TypeArguments="x:Double" />
+                  </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                </uix:VerifyExecutionTypeIntoOptions>
+              </uix:NTypeInto.VerifyOptions>
+            </uix:NTypeInto>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Clic 'Aceptar'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,194" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="EwMWR9Yh7kaMIY4evvRvdw" DesignTimeRectangle="635, 342, 40, 11" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='iframeApplication' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='form-table-2' tag='TABLE' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;&lt;webctrl id='criterio.btnContinuar_label' type='' tag='SPAN' class='dijitReset dijitInline dijitButtonText' aaname='Aceptar' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Aceptar' /&gt;" Guid="2a4ea81f-b960-4a33-aa92-4bd934d04880" InformativeScreenshot="8185a6fb5ad6167dae3284f73b1ec7b0.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/TffNr8Q1f06UIJhL6eZIoQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                      <uix:Target DesignTimeRectangle="618, 339, 60, 19" ElementType="Button" FuzzySelectorArgument="&lt;webctrl id='iframeApplication' tag='IFRAME' matching:id='fuzzy' fuzzylevel:id='0.0' /&gt;&lt;webctrl class='form-table-2' tag='TABLE' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;&lt;webctrl id='criterio.btnContinuar' type='' tag='SPAN' class='dijitReset dijitStretch dijitButtonContents' aaname='' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Aceptar' /&gt;" Guid="f623d7d6-3b08-4246-be12-1d517b480842" SearchSteps="FuzzySelector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NCheckState DisplayName="Comprobar estado de aplicación 'Aceptar(2)'" EnableIfExists="False" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="416,329" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="fb68d76a-6476-44c4-a190-314fad6dfeed" Timeout="2" Version="V5">
+              <uix:NCheckState.IfExists>
+                <Sequence DisplayName="Aparece el destino" sap:VirtualizedContainerService.HintSize="650,90" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </uix:NCheckState.IfExists>
+              <uix:NCheckState.IfNotExists>
+                <Sequence DisplayName="No aparece el destino" sap:VirtualizedContainerService.HintSize="650,90" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                </Sequence>
+              </uix:NCheckState.IfNotExists>
+              <uix:NCheckState.Target>
+                <uix:TargetAnchorable BrowserURL="e-menu.sunat.gob.pe/cl-ti-itmenu/MenuInternet.htm" ContentHash="3XrHHOqyyU2c-G6y4T3gcA" DesignTimeRectangle="817, 199, 78, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Una página incorporada en ww1.sunat.gob.pe dice' role='dialog' /&gt;&lt;ctrl name='Aceptar' role='push button' /&gt;" Guid="cc0268ea-ac26-479a-a1d4-e6169f641866" InformativeScreenshot="056b16971b1ec90b7bb6bcc1d8a678c8.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/Xz8VOqW3k06ixoJzRfOv5w" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='SUNAT - Menú SOL - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NCheckState.Target>
+            </uix:NCheckState>
+            <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Bandeja de mensajes" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;No existen facturas electrónicas emitidas entre &quot; &amp; strFechaInicio &amp; &quot; y &quot; &amp; strFechaFin &amp; &quot;.&quot;]" />
+            <TerminateWorkflow DisplayName="Finalizar flujo de trabajo" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_2" Reason="Sin facturas en el rango" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-8, -8, 1382, 736" BrowserType="Chrome" ContentHash="OFjHKYwTQUyF4M5DwZGm_Q" IconBase64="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" InformativeScreenshot="8d8dd52f990e206624e614160014c990.jpg" Reference="dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ" Selector="&lt;html app='chrome.exe' title='SUNAT - Menú SOL' /&gt;" Url="https://api-seguridad.sunat.gob.pe/v1/clientessol/4f3b88b3-d9d6-402a-b85d-6a0bc857746a/oauth2/loginMenuSol?lang=es-PE&amp;showDni=true&amp;showLanguages=false&amp;originalUrl=https://e-menu.sunat.gob.pe/cl-ti-itmenu/AutenticaMenuInternet.htm&amp;state=rO0ABXNyABFqYXZhLnV0aWwuSGFzaE1hcAUH2sHDFmDRAwACRgAKbG9hZEZhY3RvckkACXRocmVzaG9sZHhwP0AAAAAAAAx3CAAAABAAAAADdAADZXhlcHQABnBhcmFtc3QASyomKiYvY2wtdGktaXRtZW51L01lbnVJbnRlcm5ldC5odG0mYjY0ZDI2YThiNWFmMDkxOTIzYjIzYjY0MDdhMWMxZGI0MWU3MzNhNnQABGV4ZWNweA==" Version="V3">
+          <uix:TargetApp.SapInfo>
+            <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+          </uix:TargetApp.SapInfo>
+        </uix:TargetApp>
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

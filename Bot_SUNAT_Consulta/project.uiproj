@@ -1,0 +1,6 @@
+{
+  "Name": "Bot_SUNAT_Consulta",
+  "ProjectType": "Process",
+  "Description": "Bot 1 RPA ",
+  "MainFile": "Main.xaml"
+}

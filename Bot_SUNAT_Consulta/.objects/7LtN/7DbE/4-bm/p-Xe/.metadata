@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT criterio.fec_desde",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "p-XeqbOWxECxN4ykgbRjPA",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/p-XeqbOWxECxN4ykgbRjPA",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:40:35.8591839Z",
+  "Updated": "2026-12-12T07:40:35.8591839Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

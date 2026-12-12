@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Empresas",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HTmrcVNpN0Sn9NVveR1now",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/HTmrcVNpN0Sn9NVveR1now",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:09:44.3470306Z",
+  "Updated": "2026-12-12T07:09:44.3470306Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

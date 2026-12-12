@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Factura Electrónica",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "aO2574W7EUaRzByZ69tPbg",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/aO2574W7EUaRzByZ69tPbg",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:10:59.6529032Z",
+  "Updated": "2026-12-12T07:10:59.6529032Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

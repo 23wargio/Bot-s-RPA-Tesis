@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT txtContrasena",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "x6RmBkPOBEGfZXy6nQeRnw",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/x6RmBkPOBEGfZXy6nQeRnw",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:01:34.2292863Z",
+  "Updated": "2026-12-12T07:01:34.2292863Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Aceptar",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "TffNr8Q1f06UIJhL6eZIoQ",
+  "Reference": "dQD4FbM9ZEOSHC7GfvcYBA/TffNr8Q1f06UIJhL6eZIoQ",
+  "ParentRef": "dQD4FbM9ZEOSHC7GfvcYBA/4-bmVn3ACUOX7PUL02R9eQ",
+  "Created": "2026-12-12T07:43:11.9065705Z",
+  "Updated": "2026-12-12T07:43:11.9065705Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
