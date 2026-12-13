@@ -1,0 +1,6 @@
+{
+  "Name": "Bot_02_Extraccion",
+  "ProjectType": "Process",
+  "Description": "Bot 2 RPA",
+  "MainFile": "Main.xaml"
+}
