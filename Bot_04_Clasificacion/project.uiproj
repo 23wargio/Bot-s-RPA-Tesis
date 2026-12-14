@@ -1,0 +1,6 @@
+{
+  "Name": "Bot_04_Clasificacion",
+  "ProjectType": "Process",
+  "Description": "Bot 4 RPA",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,99 @@
+﻿Palabra_Clave,Codigo,Categoria
+MERCADERIA,601,Compras de mercaderias
+ENERGIA ELECTRICA,636,Servicios basicos
+ALUMBRADO PUBLICO,636,Servicios basicos
+SERVICIO DE AGUA,636,Servicios basicos
+AGUA POTABLE,636,Servicios basicos
+ALCANTARILLADO,636,Servicios basicos
+INTERNET,636,Servicios basicos
+TELEFONIA,636,Servicios basicos
+IP PUBLICA,636,Servicios basicos
+TRANSPORTE,631,Gastos de transporte
+TRASLADO,631,Gastos de transporte
+FLETE,631,Gastos de transporte
+COURIER,631,Gastos de transporte
+MENSAJERIA,631,Gastos de transporte
+ENVIO,631,Gastos de transporte
+PASAJE,631,Gastos de transporte
+MOVILIDAD,631,Gastos de transporte
+VIATICO,631,Gastos de transporte
+ALOJAMIENTO,631,Gastos de transporte
+ESTIBA,631,Gastos de transporte
+DESPACHO,631,Gastos de transporte
+SUSCRIPCION,659,Gastos administrativos
+COMPENDIO,659,Gastos administrativos
+PLAN CONTABLE,659,Gastos administrativos
+COFFEE BREAK,659,Gastos administrativos
+ALMUERZO,659,Gastos administrativos
+DESAYUNO,659,Gastos administrativos
+AGENDA,659,Gastos administrativos
+PRESENTES PROTOCOLARES,659,Gastos administrativos
+CERTIFICADOS DIGITALES,659,Gastos administrativos
+TRAMITE,659,Gastos administrativos
+ANTIVIRUS,659,Gastos administrativos
+AGUA PURIFICADA,659,Gastos administrativos
+CAFE MOLIDO,659,Gastos administrativos
+VASO,659,Gastos administrativos
+KIT DE MANTENIMIENTO,603,Suministros de oficina
+UNIDAD FUSORA,603,Suministros de oficina
+UNIDAD SSD,603,Suministros de oficina
+EQUIPO DE AIRE ACONDICIONADO SPLIT,33,Activos fijos
+IMPRESORA MULTIFUNCIONAL,33,Activos fijos
+ARCHIVADOR METALICO,33,Activos fijos
+ESTANTE METALICO,33,Activos fijos
+CONSULTORIA,632,Servicios de terceros
+ASESORIA,632,Servicios de terceros
+AUDITORIA,632,Servicios de terceros
+SERVICIO DE REVISION,632,Servicios de terceros
+SERVICIO DE LIMPIEZA,632,Servicios de terceros
+SERVICIO MENSUAL DE LIMPIEZA,632,Servicios de terceros
+SERVICIO DE DESINFECCION,632,Servicios de terceros
+MANTENIMIENTO,632,Servicios de terceros
+REPARACION,632,Servicios de terceros
+INSTALACION,632,Servicios de terceros
+SOPORTE,632,Servicios de terceros
+CONFIGURACION,632,Servicios de terceros
+CAPACITACION,632,Servicios de terceros
+CARTA DE CONTROL,632,Servicios de terceros
+EMPASTADO,632,Servicios de terceros
+RESMA,603,Suministros de oficina
+PAPEL,603,Suministros de oficina
+TONER,603,Suministros de oficina
+CARTUCHO,603,Suministros de oficina
+TINTA,603,Suministros de oficina
+ARCHIVADOR,603,Suministros de oficina
+LAPICERO,603,Suministros de oficina
+SOBRES,603,Suministros de oficina
+SOBRE MANILA,603,Suministros de oficina
+FOLDER,603,Suministros de oficina
+NOTAS ADHESIVAS,603,Suministros de oficina
+ENGRAPADORA,603,Suministros de oficina
+RESALTADOR,603,Suministros de oficina
+PERFORADOR,603,Suministros de oficina
+ETIQUETA,603,Suministros de oficina
+MICA,603,Suministros de oficina
+GRAPA,603,Suministros de oficina
+SELLO,603,Suministros de oficina
+CAJAS ARCHIVERAS,603,Suministros de oficina
+EMBALAJE,603,Suministros de oficina
+ALCOHOL GEL,603,Suministros de oficina
+JABON,603,Suministros de oficina
+INSUMOS DE LIMPIEZA,603,Suministros de oficina
+BOLSA,603,Suministros de oficina
+TECLADO,603,Suministros de oficina
+DOCKING,603,Suministros de oficina
+SERVIDOR RACK,33,Activos fijos
+GABINETE RACK,33,Activos fijos
+LAPTOP,33,Activos fijos
+COMPUTADORA,33,Activos fijos
+WORKSTATION,33,Activos fijos
+IMPRESORA,33,Activos fijos
+MONITOR,33,Activos fijos
+ESCRITORIO,33,Activos fijos
+SILLA,33,Activos fijos
+MESA DE DIRECTORIO,33,Activos fijos
+MODULO ESTACION,33,Activos fijos
+EQUIPO MULTIFUNCIONAL,33,Activos fijos
+ESTACION UPS,33,Activos fijos
+ESTABILIZADOR,33,Activos fijos
+PROYECTOR,33,Activos fijos

@@ -1,0 +1,186 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.CSV</x:String>
+      <x:String>UiPath.CSV.Activities</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="842,2321" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="strResumen" />
+      <Variable x:TypeArguments="sd:DataTable" Name="dtDatos" />
+      <Variable x:TypeArguments="s:DateTime" Name="dtPeriodo" />
+      <Variable x:TypeArguments="x:String" Name="strArchivoDatos" />
+      <Variable x:TypeArguments="x:String" Name="strPeriodo" />
+      <Variable x:TypeArguments="x:String" Default="[&quot;C:\Users\HP SUPPORT\Documents\CONTAX_RPA_PRUEBA&quot;]" Name="strRaiz" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Cuadro de diálogo de entrada" sap:VirtualizedContainerService.HintSize="452,275" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Periodo a procesar (mm/aaaa)" Title="Bot 4 - Clasificación" TopMost="False">
+      <ui:InputDialog.Result>
+        <OutArgument x:TypeArguments="x:String">[strPeriodo]</OutArgument>
+      </ui:InputDialog.Result>
+    </ui:InputDialog>
+    <If Condition="[Not DateTime.TryParseExact(strPeriodo, &quot;MM/yyyy&quot;, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.None, dtPeriodo)]" sap:VirtualizedContainerService.HintSize="452,493" sap2010:WorkflowViewState.IdRef="If_1">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,297" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Bandeja de mensajes" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Periodo inválido. Usa el formato mm/aaaa, por ejemplo 01/2026.&quot;]" />
+          <TerminateWorkflow DisplayName="Finalizar flujo de trabajo" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_1" Reason="Periodo inválido" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_3">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+    <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="s:DateTime">[dtPeriodo]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="s:DateTime">[DateTime.ParseExact(strPeriodo, "MM/yyyy", System.Globalization.CultureInfo.InvariantCulture)]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <Assign DisplayName="Asignar" sap:VirtualizedContainerService.HintSize="452,175" sap2010:WorkflowViewState.IdRef="Assign_2">
+      <Assign.To>
+        <OutArgument x:TypeArguments="x:String">[strArchivoDatos]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="x:String">[System.IO.Path.Combine(strRaiz, "02_DATOS_EXTRAIDOS", "datos_validados_" &amp; dtPeriodo.ToString("yyyy_MM") &amp; ".csv")]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <If Condition="[Not System.IO.File.Exists(strArchivoDatos)]" sap:VirtualizedContainerService.HintSize="452,493" sap2010:WorkflowViewState.IdRef="If_2">
+      <If.Then>
+        <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,297" sap2010:WorkflowViewState.IdRef="Sequence_4">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Bandeja de mensajes" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="MessageBox_2" Text="[&quot;Primero ejecuta el Bot 3 para este periodo.&quot;]" />
+          <TerminateWorkflow DisplayName="Finalizar flujo de trabajo" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_2" Reason="Finalizado" />
+        </Sequence>
+      </If.Then>
+      <If.Else>
+        <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,25" sap2010:WorkflowViewState.IdRef="Sequence_5">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </If.Else>
+    </If>
+    <ui:ReadCsvFile PathResource="{x:Null}" DataTable="[dtDatos]" Delimitator="Comma" DelimitatorForViewModel="Comma" DisplayName="Leer CSV" FilePath="[strArchivoDatos]" sap:VirtualizedContainerService.HintSize="452,170" sap2010:WorkflowViewState.IdRef="ReadCsvFile_1" />
+    <ui:InvokeCode ContinueOnError="{x:Null}" Code="var ci = System.Globalization.CultureInfo.InvariantCulture;&#xA;var periodo = DateTime.ParseExact(in_Periodo, &quot;MM/yyyy&quot;, ci);&#xA;var meses = new[] {&quot;ENERO&quot;,&quot;FEBRERO&quot;,&quot;MARZO&quot;,&quot;ABRIL&quot;,&quot;MAYO&quot;,&quot;JUNIO&quot;,&quot;JULIO&quot;,&quot;AGOSTO&quot;,&quot;SEPTIEMBRE&quot;,&quot;OCTUBRE&quot;,&quot;NOVIEMBRE&quot;,&quot;DICIEMBRE&quot;};&#xA;var origen = System.IO.Path.Combine(in_Raiz, &quot;01_COMPROBANTES_ORIGINALES&quot;, periodo.Year.ToString(), periodo.ToString(&quot;MM&quot;) + &quot;_&quot; + meses[periodo.Month - 1]);&#xA;var sello = DateTime.Now.ToString(&quot;yyyyMMdd_HHmmss&quot;);&#xA;var rutaCat = System.IO.Path.Combine(in_Raiz, &quot;categorias.csv&quot;);&#xA;if (!System.IO.File.Exists(rutaCat)) throw new Exception(&quot;No existe &quot; + rutaCat);&#xA;&#xA;Func&lt;string, string&gt; norm = s =&gt; new string(s.Normalize(System.Text.NormalizationForm.FormD)&#xA;    .Where(ch =&gt; System.Globalization.CharUnicodeInfo.GetUnicodeCategory(ch) != System.Globalization.UnicodeCategory.NonSpacingMark)&#xA;    .ToArray()).ToUpperInvariant();&#xA;var reglas = System.IO.File.ReadAllLines(rutaCat).Skip(1).Select(l =&gt; l.Split(','))&#xA;    .Where(p =&gt; p.Length &gt;= 3 &amp;&amp; p[0].Trim() != &quot;&quot;)&#xA;    .Select(p =&gt; new[] {norm(p[0].Trim()), p[1].Trim(), p[2].Trim()}).ToList();&#xA;if (reglas.Count == 0) throw new Exception(&quot;categorias.csv no tiene reglas validas&quot;);&#xA;&#xA;System.Xml.Linq.XNamespace cac = &quot;urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2&quot;;&#xA;System.Xml.Linq.XNamespace cbc = &quot;urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2&quot;;&#xA;&#xA;var res = in_Datos.Clone();&#xA;foreach (var col in new[] {&quot;Codigo_Categoria&quot;,&quot;Categoria&quot;,&quot;Estado_Clasificacion&quot;}) res.Columns.Add(col);&#xA;var log = new DataTable();&#xA;foreach (var col in new[] {&quot;Fecha_Hora&quot;,&quot;Comprobante&quot;,&quot;Operacion&quot;,&quot;Estado&quot;,&quot;Incidencia&quot;}) log.Columns.Add(col);&#xA;int clasificados = 0, revisar = 0;&#xA;&#xA;foreach (DataRow f in in_Datos.Rows)&#xA;{&#xA;    var nom = f[&quot;Archivo_Origen&quot;].ToString();&#xA;    var montos = new System.Collections.Generic.Dictionary&lt;string, decimal&gt;();&#xA;    var nombres = new System.Collections.Generic.Dictionary&lt;string, string&gt;();&#xA;    var inc = &quot;&quot;;&#xA;    bool falla = false;&#xA;    try&#xA;    {&#xA;        var doc = System.Xml.Linq.XDocument.Load(System.IO.Path.Combine(origen, nom)).Root;&#xA;        foreach (var lin in doc.Elements().Where(x =&gt; x.Name.Namespace == cac &amp;&amp; x.Name.LocalName.EndsWith(&quot;Line&quot;)))&#xA;        {&#xA;            var desc = string.Join(&quot; &quot;, lin.Elements(cac + &quot;Item&quot;).Elements(cbc + &quot;Description&quot;).Select(x =&gt; x.Value.Trim()));&#xA;            var regla = reglas.FirstOrDefault(rg =&gt; System.Text.RegularExpressions.Regex.IsMatch(norm(desc), @&quot;\b&quot; + System.Text.RegularExpressions.Regex.Escape(rg[0])));&#xA;            if (regla == null) { falla = true; inc += &quot;Sin regla: &quot; + desc + &quot;; &quot;; continue; }&#xA;            decimal importe;&#xA;            decimal.TryParse((string)lin.Element(cbc + &quot;LineExtensionAmount&quot;), System.Globalization.NumberStyles.Any, ci, out importe);&#xA;            if (!montos.ContainsKey(regla[1])) montos[regla[1]] = 0;&#xA;            montos[regla[1]] += importe;&#xA;            nombres[regla[1]] = regla[2];&#xA;        }&#xA;    }&#xA;    catch (Exception ex) { falla = true; inc = &quot;No se pudo leer el XML: &quot; + ex.Message; }&#xA;&#xA;    var ok = !falla &amp;&amp; montos.Count &gt; 0;&#xA;    if (ok) clasificados++; else revisar++;&#xA;    var codigo = montos.Count &gt; 0 ? montos.OrderByDescending(m =&gt; m.Value).First().Key : &quot;659&quot;;&#xA;    var categoria = montos.Count &gt; 0 ? nombres[codigo] : &quot;Gastos administrativos&quot;;&#xA;    if (montos.Count &gt; 1) inc += &quot;Varias categorias: &quot; + string.Join(&quot; | &quot;, montos.Select(m =&gt; m.Key + &quot;=&quot; + m.Value));&#xA;&#xA;    var fila = res.NewRow();&#xA;    foreach (DataColumn dc in in_Datos.Columns) fila[dc.ColumnName] = f[dc];&#xA;    fila[&quot;Codigo_Categoria&quot;] = codigo;&#xA;    fila[&quot;Categoria&quot;] = categoria;&#xA;    fila[&quot;Estado_Clasificacion&quot;] = ok ? &quot;Clasificado&quot; : &quot;Revisar&quot;;&#xA;    res.Rows.Add(fila);&#xA;    log.Rows.Add(DateTime.Now.ToString(&quot;dd/MM/yyyy HH:mm:ss&quot;), nom, &quot;Clasificacion&quot;, fila[&quot;Estado_Clasificacion&quot;], inc);&#xA;&#xA;    var destino = System.IO.Path.Combine(in_Raiz, &quot;05_COMPROBANTES_CLASIFICADOS&quot;, periodo.ToString(&quot;yyyy_MM&quot;), sello, ok ? codigo + &quot;_&quot; + categoria : &quot;REVISAR&quot;);&#xA;    System.IO.Directory.CreateDirectory(destino);&#xA;    foreach (var archivo in new[] {nom, f[&quot;Archivo_PDF&quot;].ToString()})&#xA;    {&#xA;        var ruta = System.IO.Path.Combine(origen, archivo);&#xA;        if (archivo != &quot;&quot; &amp;&amp; System.IO.File.Exists(ruta)) System.IO.File.Copy(ruta, System.IO.Path.Combine(destino, archivo), true);&#xA;    }&#xA;}&#xA;&#xA;Action&lt;DataTable, string&gt; guardar = (dt, destinoCsv) =&gt; {&#xA;    Func&lt;object, string&gt; q = o =&gt; &quot;\&quot;&quot; + o.ToString().Replace(&quot;\&quot;&quot;, &quot;\&quot;\&quot;&quot;) + &quot;\&quot;&quot;;&#xA;    var lineas = new System.Collections.Generic.List&lt;string&gt;();&#xA;    lineas.Add(string.Join(&quot;,&quot;, dt.Columns.Cast&lt;DataColumn&gt;().Select(k =&gt; q(k.ColumnName))));&#xA;    foreach (DataRow fl in dt.Rows) lineas.Add(string.Join(&quot;,&quot;, fl.ItemArray.Select(q)));&#xA;    System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destinoCsv));&#xA;    System.IO.File.WriteAllLines(destinoCsv, lineas, System.Text.Encoding.UTF8);&#xA;};&#xA;guardar(res, System.IO.Path.Combine(in_Raiz, &quot;02_DATOS_EXTRAIDOS&quot;, &quot;datos_clasificados_&quot; + periodo.ToString(&quot;yyyy_MM&quot;) + &quot;.csv&quot;));&#xA;guardar(log, System.IO.Path.Combine(in_Raiz, &quot;07_LOGS_E_INCIDENCIAS&quot;, &quot;log_bot4_&quot; + sello + &quot;.csv&quot;));&#xA;&#xA;out_Resumen = &quot;Clasificados: &quot; + clasificados + &quot; | Para revisar: &quot; + revisar;" DisplayName="Invocar código" sap:VirtualizedContainerService.HintSize="452,403" sap2010:WorkflowViewState.IdRef="InvokeCode_1" Language="CSharp">
+      <ui:InvokeCode.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="in_Raiz">[strRaiz]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="in_Periodo">[strPeriodo]</InArgument>
+        <InArgument x:TypeArguments="sd:DataTable" x:Key="in_Datos">[dtDatos]</InArgument>
+        <OutArgument x:TypeArguments="x:String" x:Key="out_Resumen">[strResumen]</OutArgument>
+      </ui:InvokeCode.Arguments>
+    </ui:InvokeCode>
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Bandeja de mensajes" sap:VirtualizedContainerService.HintSize="452,114" sap2010:WorkflowViewState.IdRef="MessageBox_3" Text="[strResumen]" />
+  </Sequence>
+</Activity>

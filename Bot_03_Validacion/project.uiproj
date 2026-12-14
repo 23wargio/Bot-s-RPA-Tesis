@@ -1,0 +1,6 @@
+{
+  "Name": "Bot_03_Validacion",
+  "ProjectType": "Process",
+  "Description": "Bot 3 RPA",
+  "MainFile": "Main.xaml"
+}
